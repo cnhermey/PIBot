@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="46%" r="72%">
+      <stop offset="0" stop-color="#6a3c9a"/>
+      <stop offset="0.45" stop-color="#2e1652"/>
+      <stop offset="1" stop-color="#0b0618"/>
+    </radialGradient>
+    <radialGradient id="halo" cx="50%" cy="46%" r="42%">
+      <stop offset="0" stop-color="#fff4c2" stop-opacity="0.95"/>
+      <stop offset="0.35" stop-color="#ffcf4a" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#ff9a1a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ray" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe9a0"/>
+      <stop offset="1" stop-color="#ffb52e" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="head" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff8dc"/>
+      <stop offset="0.45" stop-color="#f3cf6a"/>
+      <stop offset="1" stop-color="#b9781e"/>
+    </linearGradient>
+    <linearGradient id="visor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a1146"/>
+      <stop offset="1" stop-color="#140826"/>
+    </linearGradient>
+    <radialGradient id="eye" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.45" stop-color="#fff1a6"/>
+      <stop offset="1" stop-color="#ffbe2e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe7a1"/>
+      <stop offset="0.5" stop-color="#b07a24"/>
+      <stop offset="1" stop-color="#5a3510"/>
+    </linearGradient>
+    <clipPath id="clip"><rect x="16" y="16" width="480" height="480" rx="56"/></clipPath>
+  </defs>
+  <rect x="0" y="0" width="512" height="512" rx="68" fill="#140a22"/>
+  <g clip-path="url(#clip)">
+    <rect x="16" y="16" width="480" height="480" fill="url(#bg)"/>
+    <polygon points="256,238 229.9,-10.6 282.1,-10.6" fill="url(#ray)" opacity="0.55"/><polygon points="256,238 323.8,44.5 344.9,53.3" fill="url(#ray)" opacity="0.35"/><polygon points="256,238 413.3,43.7 450.3,80.7" fill="url(#ray)" opacity="0.55"/><polygon points="256,238 440.7,149.1 449.5,170.2" fill="url(#ray)" opacity="0.35"/><polygon points="256,238 504.6,211.9 504.6,264.1" fill="url(#ray)" opacity="0.55"/><polygon points="256,238 449.5,305.8 440.7,326.9" fill="url(#ray)" opacity="0.35"/><polygon points="256,238 450.3,395.3 413.3,432.3" fill="url(#ray)" opacity="0.55"/><polygon points="256,238 344.9,422.7 323.8,431.5" fill="url(#ray)" opacity="0.35"/><polygon points="256,238 282.1,486.6 229.9,486.6" fill="url(#ray)" opacity="0.55"/><polygon points="256,238 188.2,431.5 167.1,422.7" fill="url(#ray)" opacity="0.35"/><polygon points="256,238 98.7,432.3 61.7,395.3" fill="url(#ray)" opacity="0.55"/><polygon points="256,238 71.3,326.9 62.5,305.8" fill="url(#ray)" opacity="0.35"/><polygon points="256,238 7.4,264.1 7.4,211.9" fill="url(#ray)" opacity="0.55"/><polygon points="256,238 62.5,170.2 71.3,149.1" fill="url(#ray)" opacity="0.35"/><polygon points="256,238 61.7,80.7 98.7,43.7" fill="url(#ray)" opacity="0.55"/><polygon points="256,238 167.1,53.3 188.2,44.5" fill="url(#ray)" opacity="0.35"/>
+    <circle cx="256" cy="238" r="210" fill="url(#halo)"/>
+    <g transform="translate(118,120)"><path d="M0,-18.2 L3.8500000000000005,-3.8500000000000005 L18.2,0 L3.8500000000000005,3.8500000000000005 L0,18.2 L-3.8500000000000005,3.8500000000000005 L-18.2,0 L-3.8500000000000005,-3.8500000000000005 Z" fill="#fff6d0"/></g><g transform="translate(396,150)"><path d="M0,-13.0 L2.75,-2.75 L13.0,0 L2.75,2.75 L0,13.0 L-2.75,2.75 L-13.0,0 L-2.75,-2.75 Z" fill="#fff6d0"/></g><g transform="translate(410,330)"><path d="M0,-15.600000000000001 L3.3000000000000003,-3.3000000000000003 L15.600000000000001,0 L3.3000000000000003,3.3000000000000003 L0,15.600000000000001 L-3.3000000000000003,3.3000000000000003 L-15.600000000000001,0 L-3.3000000000000003,-3.3000000000000003 Z" fill="#fff6d0"/></g><g transform="translate(100,330)"><path d="M0,-10.4 L2.2,-2.2 L10.4,0 L2.2,2.2 L0,10.4 L-2.2,2.2 L-10.4,0 L-2.2,-2.2 Z" fill="#fff6d0"/></g><g transform="translate(150,410)"><path d="M0,-13.0 L2.75,-2.75 L13.0,0 L2.75,2.75 L0,13.0 L-2.75,2.75 L-13.0,0 L-2.75,-2.75 Z" fill="#fff6d0"/></g><g transform="translate(370,415)"><path d="M0,-10.4 L2.2,-2.2 L10.4,0 L2.2,2.2 L0,10.4 L-2.2,2.2 L-10.4,0 L-2.2,-2.2 Z" fill="#fff6d0"/></g>
+    <!-- antenna spark -->
+    <line x1="256" y1="150" x2="256" y2="112" stroke="#e8b84a" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="256" cy="98" r="26" fill="url(#eye)"/>
+    <circle cx="256" cy="98" r="11" fill="#fffbe8"/>
+    <!-- ears -->
+    <rect x="118" y="214" width="34" height="74" rx="14" fill="url(#head)" stroke="#6b4214" stroke-width="5"/>
+    <rect x="360" y="214" width="34" height="74" rx="14" fill="url(#head)" stroke="#6b4214" stroke-width="5"/>
+    <!-- head -->
+    <rect x="140" y="148" width="232" height="206" rx="62" fill="url(#head)" stroke="#6b4214" stroke-width="7"/>
+    <path d="M168,176 Q256,150 344,176" stroke="#fffbe8" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.8"/>
+    <!-- visor -->
+    <rect x="170" y="200" width="172" height="104" rx="44" fill="url(#visor)" stroke="#4a2a0c" stroke-width="5"/>
+    <!-- eyes -->
+    <circle cx="216" cy="248" r="34" fill="url(#eye)"/>
+    <circle cx="296" cy="248" r="34" fill="url(#eye)"/>
+    <ellipse cx="216" cy="248" rx="12" ry="16" fill="#fffef4"/>
+    <ellipse cx="296" cy="248" rx="12" ry="16" fill="#fffef4"/>
+    <!-- smile -->
+    <path d="M226,284 Q256,300 286,284" stroke="#ffe28a" stroke-width="7" stroke-linecap="round" fill="none"/>
+    <!-- plus badge: +20% power -->
+    <g transform="translate(372,370)">
+      <circle r="58" fill="#1a0c2e" stroke="url(#rim)" stroke-width="8"/>
+      <circle r="44" fill="url(#halo)"/>
+      <rect x="-9" y="-32" width="18" height="64" rx="5" fill="#fffbe8"/>
+      <rect x="-32" y="-9" width="64" height="18" rx="5" fill="#fffbe8"/>
+    </g>
+  </g>
+  <!-- bevelled gold frame, like a spell icon border -->
+  <rect x="16" y="16" width="480" height="480" rx="56" fill="none" stroke="url(#rim)" stroke-width="16"/>
+  <rect x="28" y="28" width="456" height="456" rx="46" fill="none" stroke="#000" stroke-opacity="0.45" stroke-width="4"/>
+</svg>
