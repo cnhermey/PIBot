@@ -7,6 +7,7 @@
 ## Category: Combat
 ## IconTexture: Interface\Icons\Spell_Holy_PowerInfusion
 ## OptionalDeps: EllesmereUI, EllesmereUIRaidFrames
+## X-Curse-Project-ID: 1835840
 
 Util.lua
 Core.lua

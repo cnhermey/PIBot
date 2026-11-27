@@ -1,6 +1,6 @@
 # PIBot
 
-WoW: Forever addon by cnhermey: glows group frames when casters pop
+WoW: Forever addon by cnhermey (CurseForge project 1835840): glows group frames when casters pop
 cooldowns so a Discipline priest knows when to cast Power Infusion.
 Player's install: `C:\Program Files (x86)\World of Warcraft\_forever_\Interface\AddOns\PIBot\`.
 Follow the `wow-forever-addon-dev` skill's conventions.
