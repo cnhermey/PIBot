@@ -28,6 +28,7 @@ and the release: `gh api repos/cnhermey/PIBot/releases/latest --jq '{tag_name, h
 
 The same workflow uploads the zip to CurseForge (Forever, game version
 1.60.1) once `CF_API_KEY` is a repository secret and PIBot.toc has
-`## X-Curse-Project-ID: <id>`; until then that step skips.
+`## X-Curse-Project-ID: <id>`; until then that step skips. Listing text
+and logo: `.github/curseforge.md`, `.github/curseforge-logo.png`.
 
 Files that shouldn't be in the zip go in `.gitattributes` as `export-ignore`.
