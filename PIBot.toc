@@ -1,0 +1,24 @@
+## Interface: 16001
+## Title: PIBot
+## Notes: Glows your group's frames when a caster pops a cooldown, so you know when to cast Power Infusion.
+## Author: cnhermey
+## Version: 0.1.0
+## SavedVariables: PIBotDB
+## Category: Combat
+## IconTexture: Interface\Icons\Spell_Holy_PowerInfusion
+## OptionalDeps: EllesmereUI, EllesmereUIRaidFrames
+
+Util.lua
+Core.lua
+UI_Common.lua
+Spells.lua
+State.lua
+Frames.lua
+Glow.lua
+Tracker.lua
+Alerts.lua
+Whispers.lua
+FocusReminder.lua
+Options.lua
+Demo.lua
+Commands.lua
