@@ -33,7 +33,8 @@ S.PI_COOLDOWN = 180
 S.PI_DURATION = 15
 S.PI_ICON = "Interface\\Icons\\Spell_Holy_PowerInfusion"
 
--- key: saved setting key. ids: original game IDs. on: watched by default.
+-- key: saved setting key. ids: original game IDs (or Forever's own).
+-- icon: icon file ID when the game might not return one. on: watched by default.
 S.WATCH = {
   { key = "combustion",  name = "Combustion",         class = "Mage",    ids = { 11129, 28682 }, on = true },
   { key = "pom",         name = "Presence of Mind",   class = "Mage",    ids = { 12043 }, on = false,
@@ -51,6 +52,8 @@ S.WATCH = {
     tip = "Eye of Moam." },
   { key = "sapphiron",   name = "Essence of Sapphiron", class = "Trinket", ids = { 28779 }, on = true,
     tip = "The Restrained Essence of Sapphiron." },
+  { key = "farseer",     name = "Rage of the Farseer", class = "Forever", ids = { 425336 }, icon = 136012, on = true,
+    tip = "A Forever buff." },
 }
 
 -- Won't stack with Power Infusion.
@@ -198,6 +201,7 @@ function S:WatchKey() return SetKey(self:WatchIDs()) end
 function S:BlockKey() return SetKey(self:BlockIDs()) end
 
 function S:Icon(e)
+  if e.icon then return e.icon end
   local id = e.ids[1]
   local icon = C_Spell and C_Spell.GetSpellTexture and ns.Clean(ns.Try("GetSpellTexture", C_Spell.GetSpellTexture, id))
   if not icon and GetSpellTexture then icon = ns.Clean(ns.Try("GetSpellTexture", GetSpellTexture, id)) end

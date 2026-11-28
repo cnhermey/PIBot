@@ -1,8 +1,8 @@
-# PIBot (v0.1.0)
+# PIBot (v0.2.0)
 
 Power Infusion is best when a caster has their own cooldown up. PIBot watches your group and shows you who to give it to, right now. It never casts anything for you: you still press Power Infusion yourself.
 
-- **Group frames glow.** When a mage, shaman, warlock, druid or priest in your group has a big cooldown up (Combustion, Elemental Mastery, Berserking, caster trinkets like Talisman of Ephemeral Power or Zandalarian Hero Charm), their raid or party frame gets a gold border. It works in combat: the game itself draws it.
+- **Group frames glow.** When a mage, shaman, warlock, druid or priest in your group has a big cooldown up (Combustion, Elemental Mastery, Berserking, Rage of the Farseer, caster trinkets like Talisman of Ephemeral Power or Zandalarian Hero Charm), their raid or party frame gets a gold border. It works in combat: the game itself draws it.
 - **Arcane Power warning.** Power Infusion doesn't stack with Arcane Power. A mage with Arcane Power up gets a red X on their frame instead.
 - **Only when it's ready.** After you cast Power Infusion the glows go away until it's ready again (3 minutes). "Show early" brings them back a few seconds before.
 - **Alert.** When your focus (and the top 5 names on your list) uses a watched cooldown, its icon and countdown show near the middle of the screen with their name, plus the raid warning sound. Move it with `/pib move`.

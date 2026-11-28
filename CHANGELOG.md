@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.2.0 (2026-11-27)
+- Rage of the Farseer is now on the list of cooldowns to watch (on by default). Frames glow while a player has it up.
+
 ## 0.1.0 (2026-11-27)
 - First version for WoW: Forever.
 - Group frames glow gold while a caster has a watched cooldown up (Combustion, Elemental Mastery, Berserking, caster trinkets), in combat too.

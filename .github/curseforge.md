@@ -18,7 +18,7 @@ Copy these into the CurseForge project form (Author Console → Create Project).
 PIBot never casts anything for you: you still press Power Infusion yourself.
 
 ### Group frames glow
-When a mage, shaman, warlock, druid or priest in your group has a big cooldown up (Combustion, Elemental Mastery, Berserking, or a caster trinket like Talisman of Ephemeral Power or Zandalarian Hero Charm), their raid or party frame gets a gold border. It works in combat: the game itself draws it.
+When a mage, shaman, warlock, druid or priest in your group has a big cooldown up (Combustion, Elemental Mastery, Berserking, Rage of the Farseer, or a caster trinket like Talisman of Ephemeral Power or Zandalarian Hero Charm), their raid or party frame gets a gold border. It works in combat: the game itself draws it.
 
 ### Arcane Power warning
 Power Infusion doesn't stack with Arcane Power. A mage with Arcane Power up gets a red X on their frame instead of a glow.

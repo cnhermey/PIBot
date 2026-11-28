@@ -2,7 +2,7 @@
 ## Title: PIBot
 ## Notes: Glows your group's frames when a caster pops a cooldown, so you know when to cast Power Infusion.
 ## Author: cnhermey
-## Version: 0.1.0
+## Version: 0.2.0
 ## SavedVariables: PIBotDB
 ## Category: Combat
 ## IconTexture: Interface\Icons\Spell_Holy_PowerInfusion
