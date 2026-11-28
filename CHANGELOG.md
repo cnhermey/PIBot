@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1 (2026-11-27)
+- Rage of the Farseer is now off by default. Tick it under "Cooldowns to watch" to watch it.
+- "Cooldowns to watch" is sorted: Combustion and Elemental Mastery first, then the other class abilities, then racials, then trinkets.
+
 ## 0.2.0 (2026-11-27)
 - Rage of the Farseer is now on the list of cooldowns to watch (on by default). Frames glow while a player has it up.
 

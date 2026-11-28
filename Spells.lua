@@ -36,10 +36,12 @@ S.PI_ICON = "Interface\\Icons\\Spell_Holy_PowerInfusion"
 -- key: saved setting key. ids: original game IDs (or Forever's own).
 -- icon: icon file ID when the game might not return one. on: watched by default.
 S.WATCH = {
+  -- Class abilities first (Combustion and Elemental Mastery on top),
+  -- then racials, then trinkets and other buffs.
   { key = "combustion",  name = "Combustion",         class = "Mage",    ids = { 11129, 28682 }, on = true },
+  { key = "elemastery",  name = "Elemental Mastery",  class = "Shaman",  ids = { 16166 }, on = true },
   { key = "pom",         name = "Presence of Mind",   class = "Mage",    ids = { 12043 }, on = false,
     tip = "Lasts until the next cast, so it's often gone before Power Infusion lands." },
-  { key = "elemastery",  name = "Elemental Mastery",  class = "Shaman",  ids = { 16166 }, on = true },
   { key = "innerfocus",  name = "Inner Focus",        class = "Priest",  ids = { 14751 }, on = false },
   { key = "berserking",  name = "Berserking",         class = "Troll",   ids = { 20554, 26296, 26297 }, on = true },
   { key = "ephemeral",   name = "Ephemeral Power",    class = "Trinket", ids = { 23271 }, on = true,
@@ -52,8 +54,8 @@ S.WATCH = {
     tip = "Eye of Moam." },
   { key = "sapphiron",   name = "Essence of Sapphiron", class = "Trinket", ids = { 28779 }, on = true,
     tip = "The Restrained Essence of Sapphiron." },
-  { key = "farseer",     name = "Rage of the Farseer", class = "Forever", ids = { 425336 }, icon = 136012, on = true,
-    tip = "A Forever buff." },
+  { key = "farseer",     name = "Rage of the Farseer", class = "Forever", ids = { 425336 }, icon = 136012, on = false,
+    tip = "A Forever buff. Off unless you tick it." },
 }
 
 -- Won't stack with Power Infusion.
